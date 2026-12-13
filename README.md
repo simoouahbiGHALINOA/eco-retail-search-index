@@ -55,13 +55,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🛍️ 🛒 🔎 📚 🧰 🫒 🦀 Retail Search Index
+## 🛍️ Retail Search Index
 
-**About:** ECO-SYS Retail project focused on search and discovery, maintained in a dedicated repository.
+**About 🛒:** ECO-SYS Retail project focused on search and 🔎 discovery, maintained in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-retail-search-index/](https://simoouahbighalinoa.github.io/eco-retail-search-index/)
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-retail-search-index/](https://simoouahbighalinoa.github.io/eco-retail-search-index/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🫒
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦀 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
